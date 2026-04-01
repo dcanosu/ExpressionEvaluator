@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ExpressionEvaluator.Core/ExpressionEvaluator.Core.csproj" />
+  <Project Path="ExpressionEvaluator.UI.Console/ExpressionEvaluator.UI.Console.csproj" />
+</Solution>
